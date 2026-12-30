@@ -1,0 +1,377 @@
+{
+  "holdout_n": 6000,
+  "holdout_defaults": 1327,
+  "holdout_non_defaults": 4673,
+  "cutoff_evaluation": [
+    {
+      "model": "Baseline LogReg",
+      "skenario": "Standar ML (LogReg)",
+      "cutoff": 0.5,
+      "ditindak": 690,
+      "ditindak_pct": 11.5,
+      "accuracy_pct": 81.88,
+      "precision_pct": 67.39,
+      "recall_pct": 35.04,
+      "f1_pct": 46.11,
+      "el_tercakup_pct": 44.1,
+      "TN": 4448,
+      "FP": 225,
+      "FN": 862,
+      "TP": 465
+    },
+    {
+      "model": "Champion XGBoost",
+      "skenario": "Standar ML (0.50)",
+      "cutoff": 0.5,
+      "ditindak": 735,
+      "ditindak_pct": 12.25,
+      "accuracy_pct": 81.9,
+      "precision_pct": 66.39,
+      "recall_pct": 36.77,
+      "f1_pct": 47.33,
+      "el_tercakup_pct": 46.55,
+      "TN": 4426,
+      "FP": 247,
+      "FN": 839,
+      "TP": 488
+    },
+    {
+      "model": "Champion XGBoost",
+      "skenario": "KS Optimal",
+      "cutoff": 0.2734,
+      "ditindak": 1516,
+      "ditindak_pct": 25.27,
+      "accuracy_pct": 78.78,
+      "precision_pct": 51.78,
+      "recall_pct": 59.16,
+      "f1_pct": 55.22,
+      "el_tercakup_pct": 60.09,
+      "TN": 3942,
+      "FP": 731,
+      "FN": 542,
+      "TP": 785
+    },
+    {
+      "model": "Champion XGBoost",
+      "skenario": "Critical Risk Tier",
+      "cutoff": 0.45,
+      "ditindak": 859,
+      "ditindak_pct": 14.32,
+      "accuracy_pct": 81.63,
+      "precision_pct": 63.1,
+      "recall_pct": 40.84,
+      "f1_pct": 49.59,
+      "el_tercakup_pct": 49.77,
+      "TN": 4356,
+      "FP": 317,
+      "FN": 785,
+      "TP": 542
+    },
+    {
+      "model": "Champion XGBoost",
+      "skenario": "High + Critical Tier",
+      "cutoff": 0.25,
+      "ditindak": 1645,
+      "ditindak_pct": 27.42,
+      "accuracy_pct": 77.37,
+      "precision_pct": 49.06,
+      "recall_pct": 60.81,
+      "f1_pct": 54.31,
+      "el_tercakup_pct": 61.7,
+      "TN": 3835,
+      "FP": 838,
+      "FN": 520,
+      "TP": 807
+    }
+  ],
+  "eda_tables": {
+    "pay_bucket_sep": [
+      {
+        "PAY_BUCKET_SEP": "No Consumption",
+        "nasabah": 2759,
+        "porsi_nasabah_pct": 9.2,
+        "porsi_ead_pct": 1.59,
+        "default_rate_pct": 13.23
+      },
+      {
+        "PAY_BUCKET_SEP": "Paid in Full",
+        "nasabah": 5686,
+        "porsi_nasabah_pct": 18.95,
+        "porsi_ead_pct": 3.88,
+        "default_rate_pct": 16.78
+      },
+      {
+        "PAY_BUCKET_SEP": "Revolving (Current)",
+        "nasabah": 14737,
+        "porsi_nasabah_pct": 49.12,
+        "porsi_ead_pct": 75.17,
+        "default_rate_pct": 12.81
+      },
+      {
+        "PAY_BUCKET_SEP": "DPD 1M",
+        "nasabah": 3688,
+        "porsi_nasabah_pct": 12.29,
+        "porsi_ead_pct": 6.55,
+        "default_rate_pct": 33.95
+      },
+      {
+        "PAY_BUCKET_SEP": "DPD 2M",
+        "nasabah": 2667,
+        "porsi_nasabah_pct": 8.89,
+        "porsi_ead_pct": 11.26,
+        "default_rate_pct": 69.14
+      },
+      {
+        "PAY_BUCKET_SEP": "DPD 3M+",
+        "nasabah": 463,
+        "porsi_nasabah_pct": 1.54,
+        "porsi_ead_pct": 1.56,
+        "default_rate_pct": 71.92
+      }
+    ],
+    "behavior_segment": [
+      {
+        "BEHAVIOR_SEGMENT": "Delinquent History",
+        "nasabah": 10069,
+        "porsi_nasabah_pct": 33.56,
+        "porsi_ead_pct": 27.57,
+        "default_rate_pct": 42.73
+      },
+      {
+        "BEHAVIOR_SEGMENT": "Inactive / Low Use",
+        "nasabah": 2673,
+        "porsi_nasabah_pct": 8.91,
+        "porsi_ead_pct": 1.77,
+        "default_rate_pct": 14.07
+      },
+      {
+        "BEHAVIOR_SEGMENT": "Transactor",
+        "nasabah": 3901,
+        "porsi_nasabah_pct": 13.0,
+        "porsi_ead_pct": 2.38,
+        "default_rate_pct": 13.71
+      },
+      {
+        "BEHAVIOR_SEGMENT": "Revolver",
+        "nasabah": 13357,
+        "porsi_nasabah_pct": 44.52,
+        "porsi_ead_pct": 68.28,
+        "default_rate_pct": 10.65
+      }
+    ],
+    "limit_band": [
+      {
+        "LIMIT_BAND": "<=50K",
+        "nasabah": 7676,
+        "porsi_nasabah_pct": 25.59,
+        "porsi_ead_pct": 11.19,
+        "default_rate_pct": 31.79
+      },
+      {
+        "LIMIT_BAND": "50K-100K",
+        "nasabah": 4822,
+        "porsi_nasabah_pct": 16.07,
+        "porsi_ead_pct": 13.76,
+        "default_rate_pct": 25.8
+      },
+      {
+        "LIMIT_BAND": "100K-200K",
+        "nasabah": 7880,
+        "porsi_nasabah_pct": 26.27,
+        "porsi_ead_pct": 28.42,
+        "default_rate_pct": 19.48
+      },
+      {
+        "LIMIT_BAND": "200K-350K",
+        "nasabah": 6265,
+        "porsi_nasabah_pct": 20.88,
+        "porsi_ead_pct": 28.27,
+        "default_rate_pct": 15.47
+      },
+      {
+        "LIMIT_BAND": ">350K",
+        "nasabah": 3357,
+        "porsi_nasabah_pct": 11.19,
+        "porsi_ead_pct": 18.35,
+        "default_rate_pct": 13.35
+      }
+    ],
+    "util_band": [
+      {
+        "UTIL_BAND": "0% (No Bill)",
+        "nasabah": 2598,
+        "porsi_nasabah_pct": 8.66,
+        "porsi_ead_pct": 0.0,
+        "default_rate_pct": 24.75
+      },
+      {
+        "UTIL_BAND": "1%-30%",
+        "nasabah": 12195,
+        "porsi_nasabah_pct": 40.65,
+        "porsi_ead_pct": 11.18,
+        "default_rate_pct": 16.93
+      },
+      {
+        "UTIL_BAND": "31%-60%",
+        "nasabah": 4306,
+        "porsi_nasabah_pct": 14.35,
+        "porsi_ead_pct": 18.21,
+        "default_rate_pct": 23.2
+      },
+      {
+        "UTIL_BAND": "61%-80%",
+        "nasabah": 2921,
+        "porsi_nasabah_pct": 9.74,
+        "porsi_ead_pct": 16.9,
+        "default_rate_pct": 27.25
+      },
+      {
+        "UTIL_BAND": "81%-100%",
+        "nasabah": 5865,
+        "porsi_nasabah_pct": 19.55,
+        "porsi_ead_pct": 37.02,
+        "default_rate_pct": 25.52
+      },
+      {
+        "UTIL_BAND": ">100% (Over-limit)",
+        "nasabah": 2115,
+        "porsi_nasabah_pct": 7.05,
+        "porsi_ead_pct": 16.69,
+        "default_rate_pct": 30.07
+      }
+    ],
+    "education": [
+      {
+        "EDUCATION_LABEL": "High School",
+        "nasabah": 4917,
+        "porsi_nasabah_pct": 16.39,
+        "porsi_ead_pct": 15.22,
+        "default_rate_pct": 25.16
+      },
+      {
+        "EDUCATION_LABEL": "University",
+        "nasabah": 14030,
+        "porsi_nasabah_pct": 46.77,
+        "porsi_ead_pct": 48.94,
+        "default_rate_pct": 23.73
+      },
+      {
+        "EDUCATION_LABEL": "Graduate School",
+        "nasabah": 10585,
+        "porsi_nasabah_pct": 35.28,
+        "porsi_ead_pct": 33.64,
+        "default_rate_pct": 19.23
+      },
+      {
+        "EDUCATION_LABEL": "Others/Unknown",
+        "nasabah": 468,
+        "porsi_nasabah_pct": 1.56,
+        "porsi_ead_pct": 2.21,
+        "default_rate_pct": 7.05
+      }
+    ],
+    "roll_rate_direction": [
+      {
+        "from_bucket": "No Consumption",
+        "membaik_pct": 0.0,
+        "tetap_pct": 81.28,
+        "memburuk_pct": 18.72
+      },
+      {
+        "from_bucket": "Paid in Full",
+        "membaik_pct": 6.58,
+        "tetap_pct": 75.69,
+        "memburuk_pct": 17.74
+      },
+      {
+        "from_bucket": "Revolving (Current)",
+        "membaik_pct": 5.06,
+        "tetap_pct": 88.87,
+        "memburuk_pct": 6.07
+      },
+      {
+        "from_bucket": "DPD 1M",
+        "membaik_pct": 0.0,
+        "tetap_pct": 100.0,
+        "memburuk_pct": 0.0
+      },
+      {
+        "from_bucket": "DPD 2M",
+        "membaik_pct": 35.63,
+        "tetap_pct": 58.05,
+        "memburuk_pct": 6.33
+      },
+      {
+        "from_bucket": "DPD 3M+",
+        "membaik_pct": 46.94,
+        "tetap_pct": 53.06,
+        "memburuk_pct": 0.0
+      }
+    ],
+    "hhi_ead": [
+      {
+        "dimension": "PAY_BUCKET_SEP",
+        "hhi_score": 5840.1,
+        "hhi_normalized": 0.5008,
+        "effective_n": 1.71,
+        "top_segment": "Revolving (Current)",
+        "top_segment_share_pct": 75.17,
+        "top_segment_default_rate_pct": 12.81
+      },
+      {
+        "dimension": "BEHAVIOR_SEGMENT",
+        "hhi_score": 5430.6,
+        "hhi_normalized": 0.3907,
+        "effective_n": 1.84,
+        "top_segment": "Revolver",
+        "top_segment_share_pct": 68.28,
+        "top_segment_default_rate_pct": 10.65
+      },
+      {
+        "dimension": "MARRIAGE_LABEL",
+        "hhi_score": 4912.9,
+        "hhi_normalized": 0.2369,
+        "effective_n": 2.04,
+        "top_segment": "Single",
+        "top_segment_share_pct": 51.67,
+        "top_segment_default_rate_pct": 20.93
+      },
+      {
+        "dimension": "EDUCATION_LABEL",
+        "hhi_score": 3763.0,
+        "hhi_normalized": 0.1684,
+        "effective_n": 2.66,
+        "top_segment": "University",
+        "top_segment_share_pct": 48.94,
+        "top_segment_default_rate_pct": 23.73
+      },
+      {
+        "dimension": "AGE_BAND",
+        "hhi_score": 3195.5,
+        "hhi_normalized": 0.1494,
+        "effective_n": 3.13,
+        "top_segment": "26-35",
+        "top_segment_share_pct": 44.96,
+        "top_segment_default_rate_pct": 19.83
+      },
+      {
+        "dimension": "UTIL_BAND",
+        "hhi_score": 2391.0,
+        "hhi_normalized": 0.0869,
+        "effective_n": 4.18,
+        "top_segment": "81%-100%",
+        "top_segment_share_pct": 37.02,
+        "top_segment_default_rate_pct": 25.52
+      },
+      {
+        "dimension": "LIMIT_BAND",
+        "hhi_score": 2258.6,
+        "hhi_normalized": 0.0323,
+        "effective_n": 4.43,
+        "top_segment": "100K-200K",
+        "top_segment_share_pct": 28.42,
+        "top_segment_default_rate_pct": 19.48
+      }
+    ]
+  }
+}

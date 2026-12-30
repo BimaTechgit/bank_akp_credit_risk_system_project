@@ -1,0 +1,71 @@
+{
+  "generated_at_utc": "2026-12-29T15:28:32.224768+00:00",
+  "citation": "Yeh, I. (2009). Default of Credit Card Clients [Dataset]. UCI Machine Learning Repository. License: CC BY 4.0.",
+  "raw_audit": {
+    "source_file": "default of credit card clients.xls",
+    "source_url": "https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip",
+    "file_size_mb": 5.28,
+    "rows": 30000,
+    "cols": 25,
+    "missing_total": 0,
+    "duplicate_ids": 0,
+    "duplicate_rows": 0,
+    "neg_bill_cells": 3932,
+    "neg_bill_customers": 1930,
+    "edu_anomalies": {
+      "0": 14,
+      "5": 280,
+      "6": 51
+    },
+    "mar_anomalies": {
+      "0": 54
+    },
+    "default_rate": 0.2212
+  },
+  "cleaning_summary": {
+    "edu_remapped_rows": 345,
+    "mar_remapped_rows": 54,
+    "edu_dist_after": {
+      "1": 10585,
+      "2": 14030,
+      "3": 4917,
+      "4": 468
+    },
+    "mar_dist_after": {
+      "1": 13659,
+      "2": 15964,
+      "3": 377
+    }
+  },
+  "artifacts_rows": {
+    "clean_portfolio.parquet": 30000,
+    "monthly_history.parquet": 180000,
+    "roll_rate.parquet": 168
+  },
+  "label_dictionaries": {
+    "EDUCATION": {
+      "1": "Graduate School",
+      "2": "University",
+      "3": "High School",
+      "4": "Others/Unknown"
+    },
+    "MARRIAGE": {
+      "1": "Married",
+      "2": "Single",
+      "3": "Others/Unknown"
+    },
+    "SEX": {
+      "1": "Male",
+      "2": "Female"
+    },
+    "PAY_STATUS": {
+      "-2": "No Consumption",
+      "-1": "Paid in Full",
+      "0": "Revolving (Current)",
+      "1": "Delay 1 Month",
+      "2": "Delay 2 Months",
+      "3": "Delay 3 Months+"
+    }
+  },
+  "assumptions_note": "BILL_AMT negatif dipertahankan sebagai saldo kredit/overpayment. Bucket DPD 3M+ menggabungkan keterlambatan >=3 bulan. Dataset UCI digunakan sebagai Proof of Concept (periode Apr-Sep 2005)."
+}

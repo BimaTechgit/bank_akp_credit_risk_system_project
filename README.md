@@ -106,4 +106,4 @@ Aplikasi akan terbuka otomatis di `http://localhost:8501`.
 ## Lisensi & Atribusi
 
 * **Dataset:** Yeh, I. C., & Lien, C. H. (2009). *The comparisons of data mining techniques for the predictive accuracy of probability of default of credit card clients.* UCI Machine Learning Repository (CC BY 4.0).
-* **Penulis:** Bimasakti Faturrahman Soetedjo · [GitHub](https://github.com/BimaTechgit)
+* **Penulis:** Bimasakti Faturrahman Soetedjo · [GitHub](https://github.com/BimaTechgit/bank_akp_credit_risk_system_project.git)
